@@ -1,4 +1,4 @@
-const CACHE = 'zeko-scanner-v1';
+const CACHE = 'zeko-scanner-v2';
 const SHELL = [
   './',
   './index.html',
