@@ -122,6 +122,7 @@
         </div>
         <div class="page-strip" id="scan-strip"></div>
         <div class="scan-actions">
+          <button class="btn btn-ghost" id="btn-card-mode" type="button">وضع البطاقة (وش وضهر)</button>
           <button class="btn btn-primary" id="btn-scan-done" disabled>راجع الصفحات (<span id="scan-count">0</span>)</button>
         </div>
         <p class="cam-path" id="cam-path"></p>
@@ -171,11 +172,14 @@
         </label>
         <div class="chips" id="filter-chips">
           <button class="chip active" data-filter="color">ألوان</button>
-          <button class="chip" data-filter="auto">تحسين تلقائي</button>
+          <button class="chip" data-filter="bright">ساطع</button>
+          <button class="chip" data-filter="magnet">مغناطيس</button>
+          <button class="chip" data-filter="text">توضيح نص</button>
           <button class="chip" data-filter="gray">رمادي</button>
           <button class="chip" data-filter="bw">أبيض وأسود</button>
         </div>
         <div class="row gap">
+          <button class="btn btn-ghost" id="btn-editor-split">اقسم صفحتين</button>
           <button class="btn btn-ghost" id="btn-editor-delete">حذف</button>
           <button class="btn btn-primary" id="btn-editor-apply">تم</button>
         </div>
@@ -329,7 +333,7 @@
         <h2>Zeko Scanner</h2>
         <p class="owner-ar" data-owner-ar>محمد ماجد، مالك ومطور</p>
         <p class="owner-en" data-owner-en>ENG/ MOHAMED MAGED · OWNER &amp; DEVELOPER</p>
-        <p class="ver">الإصدار <span id="app-version">1.9.0</span></p>
+        <p class="ver">الإصدار <span id="app-version">2.0.0</span></p>
       </div>
       <div class="card">
         <h3>إيه اللي بيعمله</h3>
