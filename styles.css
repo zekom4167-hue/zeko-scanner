@@ -348,3 +348,5 @@ body.has-native-camera .camera-bar{justify-content:center}
   margin:22px 0 30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
 .owner-footer .of-ar{color:#dbe6f2;font-size:.9rem;font-weight:600}
 .owner-footer .of-en{color:#7d8b9b;font-size:.68rem;letter-spacing:.6px;direction:ltr}
+
+.cam-path{font-size:.75rem;color:#7fe4ef;text-align:center;margin:8px 0 0;min-height:1em}
