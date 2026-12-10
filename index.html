@@ -251,35 +251,73 @@
 
     <!-- ============ SUBSCRIPTION ============ -->
     <section class="view" id="view-plan">
-      <div class="view-head"><h2>الاشتراك</h2><p>النسخة المجانية كاملة الوظايف. المدفوعة بتشيل حد التصدير اليومي.</p></div>
+      <div class="view-head">
+        <h2>الاشتراك</h2>
+        <p>تجربة ٧ أيام بكل الميزات. بعدها تختار الخطة اللي تناسبك.</p>
+      </div>
+
+      <div class="trial-banner" id="trial-banner"><b>التجربة المجانية</b><span>كل الميزات مفتوحة</span></div>
+
+      <div class="cycle-toggle" role="tablist">
+        <button class="cycle-btn is-active" data-cycle="monthly" type="button">شهري</button>
+        <button class="cycle-btn" data-cycle="yearly" type="button">سنوي <span class="save">الأوفر</span></button>
+        <button class="cycle-btn" data-cycle="lifetime" type="button">مدى الحياة</button>
+      </div>
+
       <div class="plan-grid">
         <div class="plan free">
-          <h3>مجاني</h3>
+          <h3>تجربة مجانية</h3>
           <div class="price">0 <small>جنيه</small></div>
+          <p class="price-note">أول <span class="trial-days">7</span> أيام من أول تشغيل</p>
           <ul>
-            <li>كل الوظايف: مسح، PDF، Word، توقيع</li>
-            <li><b>3 ملفات تصدير في اليوم</b></li>
+            <li><b>كل الميزات مفتوحة</b> مسح، PDF، Word، توقيع</li>
+            <li>تصدير بلا حد خلال التجربة</li>
             <li>صفحات غير محدودة في الملف الواحد</li>
-            <li>مفيش علامة مائية على المستندات</li>
+            <li>من غير علامة مائية</li>
           </ul>
           <button class="btn btn-ghost wide" disabled>الخطة الحالية</button>
         </div>
+
         <div class="plan pro">
-          <span class="ribbon">Pro</span>
+          <span class="ribbon">الأكثر اختيارًا</span>
           <h3>Zeko Scanner Pro</h3>
-          <div class="price">قريبًا</div>
+          <div class="price"><span id="pro-price">100</span> <small id="pro-unit">جنيه / شهر</small></div>
+          <p class="price-note" id="pro-note">يتجدد شهريًا، وتقدر تلغي في أي وقت</p>
           <ul>
-            <li>تصدير غير محدود</li>
-            <li>كل الوظايف زي المجاني</li>
-            <li>دعم التطوير</li>
+            <li><b>تصدير غير محدود</b> PDF و Word</li>
+            <li>توقيعات محفوظة بلا حد</li>
+            <li>دفعة صفحات كاملة في ملف واحد</li>
+            <li>أولوية في سرعة المعالجة</li>
+            <li>كل تحديثات المستقبل</li>
           </ul>
-          <button class="btn btn-primary wide" id="btn-activate">عندي كود تفعيل</button>
+          <button class="btn btn-primary wide" id="btn-subscribe">اشترك في Pro</button>
+          <button class="btn btn-ghost wide" id="btn-activate">عندي كود تفعيل</button>
         </div>
       </div>
-      <div class="card note">
-        <b>الدفع لسه مش متوصل.</b>
-        <p>طريقة التحصيل (إنستاباي أو محفظة) هتتحدد مع صاحب البرنامج. لحد ساعتها النسخة المجانية شغالة بالكامل، وأي كود تفعيل بيشتغل أوفلاين على الجهاز.</p>
+
+      <div class="card" id="pay-box"></div>
+
+      <div class="pay-methods">
+        <span>الدفع هيبقى عن طريق</span>
+        <div class="pay-row">
+          <span class="pay-chip">إنستاباي</span>
+          <span class="pay-chip">محفظة موبايل</span>
+          <span class="pay-chip">بطاقة بنكية</span>
+        </div>
       </div>
+
+      <div class="card note">
+        <b>التحصيل يدوي دلوقتي.</b>
+        <p>بتحوّل على رقم إنستاباي أو المحفظة اللي المالك بيحطه، وبتكتب رقم العملية، والاشتراك بيتفعّل بعد تأكيده من لوحة المالك. مفيش بوابة دفع مرخصة متوصلة، والأسعار قابلة للتغيير من الإعدادات من غير تحديث التطبيق.</p>
+      </div>
+    </section>
+
+    <section class="view" id="view-owner">
+      <div class="view-head">
+        <h2>لوحة المالك</h2>
+        <p>إدارة الاشتراكات والمستخدمين.</p>
+      </div>
+      <div id="owner-body"></div>
     </section>
 
     <!-- ============ ABOUT ============ -->
@@ -289,7 +327,7 @@
         <h2>Zeko Scanner</h2>
         <p class="owner-ar">محمد ماجد، مالك ومطوّر</p>
         <p class="owner-en">ENG/ MOHAMED MAGED · OWNER &amp; DEVELOPER</p>
-        <p class="ver">الإصدار <span id="app-version">1.3.0</span></p>
+        <p class="ver">الإصدار <span id="app-version">1.5.0</span></p>
       </div>
       <div class="card">
         <h3>إيه اللي بيعمله</h3>
@@ -307,6 +345,7 @@
           <li>التوقيع مرسوم ومحفوظ محليًا، ومش توقيع إلكتروني معتمد قانونًا.</li>
         </ul>
       </div>
+      <button class="link-btn owner-link" id="btn-owner-open" type="button">لوحة المالك</button>
       <p class="foot">© <span id="year"></span> محمد ماجد — Zeko Scanner</p>
     </section>
 
