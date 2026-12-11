@@ -353,3 +353,7 @@ body.has-native-camera .camera-bar{justify-content:center}
 
 .cam-diag-row{text-align:center;margin:2px 0 6px}
 .cam-diag-row .link-btn{font-size:.75rem;opacity:.7}
+
+.pc-order{margin-bottom:-1px}
+.pc-order button{font-size:1rem;color:#7fe4ef}
+.pc-tools button:disabled{opacity:.3}
