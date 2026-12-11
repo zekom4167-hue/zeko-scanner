@@ -362,3 +362,8 @@ body.has-native-camera .camera-bar{justify-content:center}
 
 #view-editor{padding-bottom:96px}
 .annot-chips{position:relative;z-index:2}
+
+.wm-row{display:flex;flex-direction:column;gap:8px;margin:10px 0 12px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px}
+.wm-toggle{display:flex;align-items:center;gap:8px;font-size:.88rem;color:#dbe6f2}
+.wm-toggle input{width:18px;height:18px;accent-color:#12b5c8}
