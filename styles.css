@@ -370,3 +370,6 @@ body.has-native-camera .camera-bar{justify-content:center}
 
 .docs-search{margin-bottom:10px}
 .d-folder{color:#7fe4ef}
+
+/* 6.0.0: the picker input must never render as a visible "Choose Files" control */
+#photo-input,#cam-input{position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
