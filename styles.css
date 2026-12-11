@@ -367,3 +367,6 @@ body.has-native-camera .camera-bar{justify-content:center}
   background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px}
 .wm-toggle{display:flex;align-items:center;gap:8px;font-size:.88rem;color:#dbe6f2}
 .wm-toggle input{width:18px;height:18px;accent-color:#12b5c8}
+
+.docs-search{margin-bottom:10px}
+.d-folder{color:#7fe4ef}
