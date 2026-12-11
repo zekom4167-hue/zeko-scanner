@@ -357,3 +357,8 @@ body.has-native-camera .camera-bar{justify-content:center}
 .pc-order{margin-bottom:-1px}
 .pc-order button{font-size:1rem;color:#7fe4ef}
 .pc-tools button:disabled{opacity:.3}
+
+.annot-chips{margin:6px 0 10px}
+
+#view-editor{padding-bottom:96px}
+.annot-chips{position:relative;z-index:2}
